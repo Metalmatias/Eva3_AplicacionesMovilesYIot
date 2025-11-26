@@ -92,6 +92,8 @@ class HomeActivity : AppCompatActivity() {
         intento.putExtra("contenido", noticia.contenido)
         intento.putExtra("autor", noticia.autor)
         intento.putExtra("fecha", noticia.fecha)
+        intento.putExtra("urlImagen", noticia.urlImagen)
+
         startActivity(intento)
     }
 }
