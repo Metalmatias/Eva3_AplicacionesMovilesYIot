@@ -11,7 +11,6 @@
         android:layout_height="80dp"
         android:src="@drawable/anhadir_persona"
         android:contentDescription="Icono registro"
-        android:layout_gravity="center"
         android:layout_marginBottom="16dp"/>
 
     <TextView
@@ -23,14 +22,14 @@
         android:layout_marginBottom="24dp"/>
 
     <EditText
-        android:id="@+id/etNombreReg"
+        android:id="@+id/etNombreRegistro"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Nombre completo"
         android:inputType="textPersonName"/>
 
     <EditText
-        android:id="@+id/etEmailReg"
+        android:id="@+id/etCorreoRegistro"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Correo electrónico"
@@ -38,7 +37,7 @@
         android:layout_marginTop="16dp"/>
 
     <EditText
-        android:id="@+id/etClaveReg"
+        android:id="@+id/etClaveRegistro"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Contraseña"
@@ -53,11 +52,10 @@
         android:layout_marginTop="24dp"/>
 
     <Button
-        android:id="@+id/btnVolverReg"
+        android:id="@+id/btnVolverRegistro"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Volver"
         android:layout_marginTop="16dp"
         style="@style/Widget.MaterialComponents.Button.TextButton"/>
-
 </LinearLayout>

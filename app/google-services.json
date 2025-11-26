@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44823881190",
+    "project_id": "eva3-pedroleiva",
+    "storage_bucket": "eva3-pedroleiva.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44823881190:android:04abbced5ae8f86aba6227",
+        "android_client_info": {
+          "package_name": "com.example.eva2_pedroleiva_aplicacionyiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC91rVGETK-5kJQRnH8j72wbneD2WZIcqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

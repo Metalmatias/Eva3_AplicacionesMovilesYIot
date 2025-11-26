@@ -11,7 +11,6 @@
         android:layout_height="80dp"
         android:src="@drawable/candado"
         android:contentDescription="Icono recuperar"
-        android:layout_gravity="center"
         android:layout_marginBottom="16dp"/>
 
     <TextView
@@ -25,30 +24,29 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ingresa tu correo y te enviaremos un enlace para recuperarlo"
+        android:text="Ingresa tu correo y te enviaremos una contraseña temporal."
         android:gravity="center"
         android:layout_marginBottom="16dp"/>
 
     <EditText
-        android:id="@+id/etEmailRec"
+        android:id="@+id/etCorreoRecuperar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Correo electrónico"
         android:inputType="textEmailAddress"/>
 
     <Button
-        android:id="@+id/btnRecuperar"
+        android:id="@+id/btnEnviarRecuperar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Enviar enlace"
         android:layout_marginTop="24dp"/>
 
     <Button
-        android:id="@+id/btnVolverRec"
+        android:id="@+id/btnVolverRecuperar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Volver"
         android:layout_marginTop="16dp"
         style="@style/Widget.MaterialComponents.Button.TextButton"/>
-
 </LinearLayout>
